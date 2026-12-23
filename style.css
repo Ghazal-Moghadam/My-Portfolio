@@ -311,9 +311,12 @@ hr {
 }
 
 .about-page h1,
-.about-page h2,
 .about-page h3 {
     color: #185C46 !important;
+}
+
+.about-page h2 {
+    color: #D6F0E9 !important;
 }
 
 .about-page table {
@@ -418,9 +421,13 @@ hr {
 }
 
 .gallery-page h1,
-.gallery-page h2,
 .gallery-page h3 {
     color: #185C46 !important;
+}
+
+
+.gallery-page h2 {
+    color: #D6F0E9 !important;
 }
 
 .gallery-page img {
@@ -644,15 +651,8 @@ hr {
     }
 }
 
-/* Gallery Images - Equal Height */
-
-.gallery-uiux img,
-.gallery-graphic img,
-.gallery-typography img {
-    width: auto;
-    height: 300px;
-    object-fit: cover;
-    object-position: center;
-    margin: 10px;
-    vertical-align: middle;
+.navbar h2
+ {
+    margin: 0;
+    color: #D6F0E9;
 }
