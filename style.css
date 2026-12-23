@@ -649,7 +649,8 @@ hr {
 .gallery-uiux img,
 .gallery-graphic img,
 .gallery-typography img {
-    height: 500px;
+    width: auto;
+    height: 300px;
     object-fit: cover;
     object-position: center;
     margin: 10px;
