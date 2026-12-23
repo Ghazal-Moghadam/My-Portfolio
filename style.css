@@ -1,0 +1,645 @@
+
+/* =====================================
+   1. General Settings - All Pages
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("./Images/monet-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #DCEBE8;
+
+    color: #365B60;
+    font-family: Lalezar, sans-serif;
+    font-size: 20px;
+
+    margin: 20px;
+    line-height: 1.8;
+}
+
+/* Main Sections */
+body > div:not(.navbar) {
+    background-color: rgba(225, 245, 240, 0.35);
+
+    padding: 22px;
+    margin: 20px 0;
+
+    border: 2px solid rgba(255, 255, 255, 0.65);
+    border-radius: 15px;
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =====================================
+   2. Navigation Menu
+===================================== */
+
+.navbar {
+    background-color: rgba(35, 67, 75, 0.88);
+    color: #F0FAF8;
+
+    border: 1px solid rgba(205, 235, 230, 0.45);
+    border-radius: 18px;
+
+    padding: 18px;
+    text-align: center;
+
+    font-family: Lalezar, sans-serif;
+    font-size: 27px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 5px 20px rgba(25, 55, 60, 0.20);
+}
+
+.navbar h2 {
+    margin: 0;
+    color: #D6F0E9;
+}
+
+.navbar a {
+    color: #E0F3F1;
+    font-family: Lalezar, sans-serif;
+    font-size: 27px;
+
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #9ADCCB;
+}
+
+
+/* =====================================
+   3. General Text Settings
+===================================== */
+
+h1 {
+    color: #164F3D;
+    font-family: Impact, Lalezar, sans-serif;
+    font-size: 46px;
+    font-weight: normal;
+    text-align: center;
+}
+
+h2 {
+    color: #185C46;
+    font-family: Titr, Lalezar, sans-serif;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+h3 {
+    color: #246B50;
+    font-family: Lalezar, sans-serif;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+p, li {
+    color: #365B60;
+    font-family: Lalezar, sans-serif;
+    font-size: 20px;
+    line-height: 2;
+}
+
+ul {
+    line-height: 2;
+}
+
+a {
+    color: #287C7B;
+    font-family: Lalezar, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #4EAA91;
+    text-decoration: underline;
+}
+
+.english-title {
+    font-family: Impact, sans-serif;
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.justify-text {
+    text-align: justify;
+}
+
+.center-heading {
+    text-align: center;
+}
+
+
+/* =====================================
+   4. Images and Videos
+===================================== */
+
+img {
+    width: 280px;
+    max-width: 90%;
+    height: auto;
+
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    margin: 8px;
+}
+
+video {
+    width: 500px;
+    max-width: 90%;
+    height: auto;
+
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =====================================
+   5. Tables
+===================================== */
+
+table {
+    width: 100%;
+    max-width: 100%;
+
+    border-collapse: collapse;
+    text-align: center;
+
+    background-color: rgba(242, 250, 248, 0.82);
+
+    font-family: Lalezar, sans-serif;
+    font-size: 19px;
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.10);
+}
+
+th, td {
+    border: 1px solid #B7D8D2;
+    padding: 10px;
+}
+
+th {
+    background-color: rgba(191, 226, 219, 0.90);
+    color: #315F60;
+}
+
+
+/* =====================================
+   6. Forms
+===================================== */
+
+form {
+    background-color: rgba(221, 241, 235, 0.55);
+
+    padding: 20px;
+
+    border: 2px solid #B7D8D2;
+    border-radius: 15px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+
+    border: 1px solid #79928F;
+    border-radius: 7px;
+
+    background-color: rgba(255, 255, 255, 0.85);
+
+    font-family: Lalezar, sans-serif;
+    font-size: 18px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #287C7B;
+    color: white;
+
+    padding: 10px 22px;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #185C46;
+}
+
+label {
+    font-family: Lalezar, sans-serif;
+    font-size: 19px;
+    color: #365B60;
+}
+
+
+/* =====================================
+   7. Horizontal Lines
+===================================== */
+
+hr {
+    width: 75%;
+    border: 1px solid #AFCFCB;
+}
+
+
+/* =====================================
+   8. About Page
+===================================== */
+
+.about-page > div:nth-of-type(2) {
+    background-color: rgba(210, 235, 245, 0.40);
+}
+
+.about-page > div:nth-of-type(3) {
+    background-color: rgba(215, 239, 229, 0.40);
+}
+
+.about-page > div:nth-of-type(4) {
+    background-color: rgba(205, 235, 231, 0.40);
+}
+
+.about-page > div:nth-of-type(5) {
+    background-color: rgba(220, 239, 245, 0.40);
+}
+
+.about-page > div:nth-of-type(6) {
+    background-color: rgba(215, 239, 224, 0.40);
+}
+
+.about-page > div:nth-of-type(7) {
+    background-color: rgba(225, 242, 239, 0.40);
+}
+
+.about-page > div:nth-of-type(8) {
+    background-color: rgba(210, 235, 245, 0.40);
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+    color: #185C46 !important;
+}
+
+.about-page table {
+    margin: 20px 0;
+}
+
+
+/* =====================================
+   9. Contact Page
+===================================== */
+
+.contact-page > div:nth-of-type(2) {
+    background-color: rgba(210, 235, 245, 0.35);
+}
+
+.contact-page > div:nth-of-type(3) {
+    background-color: rgba(215, 239, 229, 0.35);
+}
+
+.contact-page > div:nth-of-type(4) {
+    background-color: rgba(205, 235, 231, 0.35);
+}
+
+.contact-page > div:nth-of-type(5) {
+    background-color: rgba(220, 239, 245, 0.35);
+}
+
+.contact-page > div:nth-of-type(6) {
+    background-color: rgba(215, 239, 224, 0.35);
+}
+
+.contact-page > div:nth-of-type(7) {
+    background-color: rgba(225, 242, 239, 0.40);
+}
+
+.contact-page > div:nth-of-type(8) {
+    background-color: rgba(210, 235, 245, 0.35);
+}
+
+/* Contact Social Media */
+
+.contact-social-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    list-style-type: none;
+    padding: 10px;
+}
+
+.contact-social-list li {
+    background-color: rgba(255, 255, 255, 0.55);
+
+    border: 1px solid #B7D8D2;
+    border-radius: 12px;
+
+    padding: 10px 18px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =====================================
+   10. Gallery Page
+===================================== */
+
+.gallery-uiux,
+.gallery-graphic,
+.gallery-typography,
+.gallery-multimedia {
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 16px;
+
+    padding: 22px;
+    margin: 25px 0;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.gallery-uiux {
+    background-color: rgba(210, 235, 245, 0.45);
+}
+
+.gallery-graphic {
+    background-color: rgba(215, 239, 229, 0.45);
+}
+
+.gallery-typography {
+    background-color: rgba(205, 235, 231, 0.45);
+}
+
+.gallery-multimedia {
+    background-color: rgba(220, 239, 245, 0.45);
+}
+
+.gallery-page > div:not(.navbar) {
+    background-color: rgba(232, 247, 246, 0.35);
+}
+
+.gallery-page h1,
+.gallery-page h2,
+.gallery-page h3 {
+    color: #185C46 !important;
+}
+
+.gallery-page img {
+    width: 280px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.gallery-page video {
+    width: 500px;
+    max-width: 90%;
+    height: auto;
+}
+
+
+/* =====================================
+   11. Home Page
+===================================== */
+
+.home-page > div:not(.navbar) {
+    background-color: rgba(232, 247, 246, 0.35);
+    border-color: rgba(255, 255, 255, 0.65);
+}
+
+.home-page .pastel-blue {
+    background-color: rgba(185, 222, 235, 0.48);
+}
+
+.home-page .pastel-pink {
+    background-color: rgba(206, 232, 222, 0.48);
+}
+
+.home-page .pastel-mint {
+    background-color: rgba(190, 225, 205, 0.48);
+}
+
+.home-page .pastel-peach {
+    background-color: rgba(220, 235, 220, 0.48);
+}
+
+.home-page p,
+.home-page li {
+    color: #365B60;
+}
+
+
+/* =====================================
+   12. Box Model
+===================================== */
+
+.box-model-example {
+    width: 80%;
+
+    padding: 20px;
+    border: 3px solid #287C7B;
+    margin: 20px auto;
+
+    background-color: rgba(215, 239, 229, 0.50);
+}
+
+
+/* =====================================
+   13. Border Examples
+===================================== */
+
+.border-solid {
+    border: 3px solid #287C7B;
+}
+
+.border-dashed {
+    border: 3px dashed #287C7B;
+}
+
+.border-dotted {
+    border: 3px dotted #287C7B;
+}
+
+.border-double {
+    border: 4px double #287C7B;
+}
+
+.border-rounded {
+    border: 2px solid #287C7B;
+    border-radius: 15px;
+}
+
+
+/* =====================================
+   14. Box Shadow Examples
+===================================== */
+
+.shadow-soft {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.10);
+}
+
+.shadow-medium {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.shadow-strong {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =====================================
+   15. CSS Units
+===================================== */
+
+.unit-pixel {
+    font-size: 24px;
+}
+
+.unit-rem {
+    font-size: 1.5rem;
+}
+
+.unit-em {
+    font-size: 1.2em;
+}
+
+.unit-percent {
+    width: 50%;
+}
+
+.unit-vw {
+    width: 50vw;
+}
+
+.unit-vh {
+    height: 50vh;
+}
+
+
+/* =====================================
+   16. Flexbox Gallery
+===================================== */
+
+.gallery-container {
+    display: flex;
+
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 160px;
+    height: 190px;
+
+    object-fit: cover;
+}
+
+
+/* =====================================
+   17. Responsive Layout
+===================================== */
+
+@media screen and (max-width: 700px) {
+
+    body {
+        margin: 10px;
+        font-size: 18px;
+    }
+
+    body > div:not(.navbar) {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    .navbar a {
+        font-size: 21px;
+        padding: 5px;
+    }
+
+    table {
+        font-size: 15px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+
+    .contact-social-list {
+        flex-direction: column;
+    }
+
+    .contact-social-list li {
+        width: 100%;
+        text-align: center;
+    }
+
+    img {
+        width: 220px;
+        max-width: 100%;
+    }
+
+    video {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .gallery-container img {
+        width: 120px;
+        height: 150px;
+    }
+}
